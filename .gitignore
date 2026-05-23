@@ -1,0 +1,8 @@
+config/paypal.local.php
+logs/*
+cache/*
+!cache/.gitkeep
+!cache/orders/.gitkeep
+!cache/replay/.gitkeep
+!logs/.gitkeep
+
